@@ -26,7 +26,7 @@ public class PasswordController {
                     background-color: #f4f6f8;
                 }
 
-                /* Ajuste del contenido principal */
+             
                 .content {
                     margin-left: 250px;
                     padding: 40px;

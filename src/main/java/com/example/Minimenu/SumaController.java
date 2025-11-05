@@ -24,9 +24,9 @@ public class SumaController {
                     background-color: #f4f6f8;
                 }
 
-                /* Contenedor principal ajustado al menú lateral */
+              
                 .content {
-                    margin-left: 250px; /* espacio para el menú lateral */
+                    margin-left: 250px; 
                     padding: 40px;
                 }
 

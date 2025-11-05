@@ -99,7 +99,7 @@ public class GlobalExceptionController {
                 }
 
                 .content {
-                    margin-left: 250px; /* espacio para menú lateral */
+                    margin-left: 250px;
                     padding: 40px;
                 }
 

@@ -205,7 +205,7 @@ public class HomeController {
                         background-color: #f4f6f8;
                     }
 
-                    /* Ajuste para el contenido */
+                    
                     .content {
                         margin-left: 250px;
                         padding: 40px;
